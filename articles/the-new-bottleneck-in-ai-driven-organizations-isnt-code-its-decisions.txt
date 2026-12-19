@@ -1,0 +1,246 @@
+1:"$Sreact.fragment"
+2:I[6778,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-37714dd8283c9b9d.js"],"Navbar"]
+3:I[9766,[],""]
+4:I[8924,[],""]
+5:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","904","static/chunks/app/articles/%5Bslug%5D/page-fde6696f53539df5.js"],""]
+6:I[45,["619","static/chunks/619-ba102abea3e3d0e4.js","904","static/chunks/app/articles/%5Bslug%5D/page-fde6696f53539df5.js"],"default"]
+7:I[9622,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-37714dd8283c9b9d.js"],"Contact"]
+8:I[9274,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-37714dd8283c9b9d.js"],"SectionMotion"]
+9:I[7628,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-37714dd8283c9b9d.js"],"SWRegistry"]
+e:I[7150,[],""]
+:HL["/_next/static/media/79f0f365efbf4f90-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/072e8ea827d16c36.css","style"]
+0:{"P":null,"b":"GxXc1LtFFpYj4jEYtv5uW","p":"","c":["","articles","the-new-bottleneck-in-ai-driven-organizations-isnt-code-its-decisions"],"i":false,"f":[[["",{"children":["articles",{"children":[["slug","the-new-bottleneck-in-ai-driven-organizations-isnt-code-its-decisions","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/072e8ea827d16c36.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n  try {\n    if (localStorage.getItem(\"jsvk-theme\") === \"light\") {\n      document.documentElement.dataset.theme = \"light\";\n      document.querySelector('meta[name=\"theme-color\"]')?.setAttribute(\"content\", \"#fff6e5\");\n    }\n  } catch {}\n\n  // Preload only the cover that matches the saved theme and the mobile crop.\n  if (location.pathname === \"/\") {\n    const cover = document.documentElement.dataset.theme === \"light\" ? \"light\" : \"cover\";\n    const size = matchMedia(\"(max-width: 640px)\").matches ? \"-small\" : \"\";\n    const hint = document.createElement(\"link\");\n    hint.rel = \"preload\";\n    hint.as = \"image\";\n    hint.type = \"image/avif\";\n    hint.fetchPriority = \"high\";\n    hint.href = \"/images/cover-story/\" + cover + size + \".avif\";\n    document.head.appendChild(hint);\n  }\n"}}]}],["$","body",null,{"className":"__variable_c62acc __variable_c12c46","children":[["$","a",null,{"href":"#main-content","className":"skip-to-content","children":"Skip to content"}],["$","$L2",null,{}],["$","main",null,{"id":"main-content","tabIndex":-1,"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"inner-page","children":[["$","header",null,{"className":"inner-header","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"page-lead","children":"The page you’re looking for may have moved."}]]}],["$","$L5",null,{"href":"/","className":"action","children":"Back to the portfolio"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"cover-story","id":"contact","children":["$","div",null,{"className":"bottom","children":[["$","div",null,{"children":[["$","h2",null,{"className":"rubric","children":["Let’s talk",["$","span",null,{"children":"."}]]}],["$","p",null,{"children":["Jitendra Santosh Varma Kosuri"," · ","Hyderabad, India"]}]]}],["$","div",null,{"className":"contact-links","children":[["$","a",null,{"href":"mailto:hello@jsvkforge.com","children":["hello@jsvkforge.com"," ",["$","$L6",null,{"ref":"$undefined","iconNode":[["path",{"d":"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7","key":"132q7q"}],["rect",{"x":"2","y":"4","width":"20","height":"16","rx":"2","key":"izxlao"}]],"className":"lucide-mail","aria-hidden":"true"}]]}],["$","div",null,{"children":[["$","a","GitHub",{"href":"https://github.com/JSantoshVarmaKosuri","target":"_blank","rel":"noopener noreferrer","children":["GitHub"," ",["$","$L6",null,{"ref":"$undefined","iconNode":[["path",{"d":"M7 7h10v10","key":"1tivn9"}],["path",{"d":"M7 17 17 7","key":"1vkiza"}]],"className":"lucide-arrow-up-right","aria-hidden":"true"}]]}],["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/jitendrasantoshvarmakosuri","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn"," ",["$","$L6",null,{"ref":"$undefined","iconNode":"$0:f:0:1:1:props:children:1:props:children:1:props:children:3:props:children:props:children:1:props:children:1:props:children:0:props:children:2:props:iconNode","className":"lucide-arrow-up-right","aria-hidden":"true"}]]}]]}]]}],["$","$L7",null,{}]]}]}],["$","$L8",null,{}],["$","$L9",null,{}]]}]]}]]}],{"children":["articles",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","the-new-bottleneck-in-ai-driven-organizations-isnt-code-its-decisions","d"],["$","$1","c",{"children":[null,["$","div",null,{"className":"inner-page reading-page","children":[["$","$L5",null,{"className":"text-link crumb","href":"/articles","children":[["$","$L6",null,{"ref":"$undefined","iconNode":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]],"className":"lucide-arrow-left","size":16,"aria-hidden":"true"}]," All writing"]}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$La","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$Lb","forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}],{"children":["__PAGE__","$Lc",{},null,false]},null,false]},null,false]},null,false],"$Ld",false]],"m":"$undefined","G":["$e",[]],"s":false,"S":true}
+10:I[4431,[],"OutletBoundary"]
+12:I[5278,[],"AsyncMetadataOutlet"]
+14:I[4431,[],"ViewportBoundary"]
+16:I[4431,[],"MetadataBoundary"]
+17:"$Sreact.suspense"
+a:["$","$L4",null,{}]
+b:[["$","section",null,{"className":"inner-header","children":[["$","h1",null,{"children":"Article not found"}],["$","p",null,{"className":"page-lead","children":"This article may have been moved or removed."}],["$","$L5",null,{"href":"/articles","className":"action","children":"Browse writing"}]]}],[]]
+c:["$","$1","c",{"children":["$Lf",null,["$","$L10",null,{"children":["$L11",["$","$L12",null,{"promise":"$@13"}]]}]]}]
+d:["$","$1","h",{"children":[null,[["$","$L14",null,{"children":"$L15"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L16",null,{"children":["$","div",null,{"hidden":true,"children":["$","$17",null,{"fallback":null,"children":"$L18"}]}]}]]}]
+19:T1c57,<p>In a previous article, we looked at the first trap AI creates:</p>
+<blockquote>
+<p>We can write code faster than we can understand it.</p>
+</blockquote>
+<p>Let's assume you've solved that.</p>
+<p>Your team slows down just enough. Pull requests are reviewed properly. Systems remain clean and maintainable.</p>
+<p>No chaos. No obvious dysfunction.</p>
+<p>On paper, everything looks healthy.</p>
+<p>And yet...</p>
+<p>Something still feels off.</p>
+<hr>
+<h2>A Familiar Scene (Now Accelerated)</h2>
+<p>A product leader walks into a quarterly review.</p>
+<p>The dashboard looks excellent:</p>
+<ul>
+<li>More features shipped than last quarter</li>
+<li>Cycle time is down</li>
+<li>AI adoption is up</li>
+<li>Cost per ticket is lower</li>
+</ul>
+<p>Everything signals progress.</p>
+<p>Then the questions begin:</p>
+<ul>
+<li>Why are customers still confused?</li>
+<li>Why are teams building similar features?</li>
+<li>Why does every workflow feel slightly different?</li>
+<li>Why are we reworking things we just shipped?</li>
+</ul>
+<p>There’s no clear answer.</p>
+<p>Because the problem isn't visible in the metrics.</p>
+<hr>
+<h2>We've Seen This Before — Just Slower</h2>
+<p>This pattern isn't new.</p>
+<p>In large-scale platform organizations operating with autonomous teams, local optimization has always created overlap, fragmentation, and inconsistent user experiences.</p>
+<p>But there was a natural constraint:</p>
+<p><strong>Execution was expensive.</strong></p>
+<p>Time, effort, and coordination acted as filters.</p>
+<p>Not everything could be built.</p>
+<p>Bad decisions had limits.</p>
+<hr>
+<h2>AI Removes That Filter</h2>
+<p>Now that filter is weaker.</p>
+<p>The initial act of building has become dramatically cheaper.</p>
+<p>Multiple teams can:</p>
+<ul>
+<li>Explore the same idea</li>
+<li>Prototype in parallel</li>
+<li>Ship in days</li>
+</ul>
+<p>What once acted as a natural gate—cost, time, and effort—is no longer doing its job.</p>
+<p>Ideas that would have been rejected earlier now make it into production.</p>
+<p>Not because they are better.</p>
+<p>Because they are easier to build.</p>
+<hr>
+<h2>And That's the Problem</h2>
+<p>When the cost of building drops, the discipline of prioritization often drops with it.</p>
+<p>Resource constraints fade.</p>
+<p>Justification becomes lighter.</p>
+<p>Sequencing becomes optional.</p>
+<p>So instead of choosing carefully—</p>
+<p>Teams build freely.</p>
+<hr>
+<h2>What This Looks Like in Practice</h2>
+<p>Take a typical enterprise platform.</p>
+<h3>Six Months Ago</h3>
+<ul>
+<li>One reporting system</li>
+<li>One workflow</li>
+<li>Clear ownership</li>
+</ul>
+<h3>Today</h3>
+<ul>
+<li>One team builds a dashboard generator</li>
+<li>Another adds an AI-powered summary layer</li>
+<li>A third creates a custom reporting workflow</li>
+</ul>
+<p>Each solution is useful.</p>
+<p>Each ships quickly.</p>
+<p>None are aligned.</p>
+<p>The result:</p>
+<ul>
+<li>Multiple reporting experiences for customers</li>
+<li>Conflicting data definitions</li>
+<li>Overlapping systems to maintain</li>
+<li>Increasing coordination overhead</li>
+</ul>
+<p>From the outside:</p>
+<blockquote>
+<p>Innovation.</p>
+</blockquote>
+<p>From the inside:</p>
+<blockquote>
+<p>Fragmentation.</p>
+</blockquote>
+<p>And while building felt cheap, maintaining all of this is not.</p>
+<hr>
+<h2>Fixing Code Didn't Fix This</h2>
+<p>Even with:</p>
+<ul>
+<li>Clean code</li>
+<li>Strong reviews</li>
+<li>Good engineering discipline</li>
+</ul>
+<p>You still end up here.</p>
+<p>Because the issue isn't <em>how</em> things are built.</p>
+<p>It's <em>why</em> they're built.</p>
+<hr>
+<h2>When Execution Speeds Up, Decision Cost Explodes</h2>
+<p>This is the shift most organizations haven't fully internalized.</p>
+<h3>Before</h3>
+<ul>
+<li>Execution was the bottleneck</li>
+<li>Decisions were naturally constrained</li>
+</ul>
+<h3>Now</h3>
+<ul>
+<li>Execution is fast</li>
+<li>The system cost of decisions is delayed</li>
+</ul>
+<p>And delayed costs are dangerous.</p>
+<p>Because by the time they show up—</p>
+<p>They're embedded across teams, systems, and workflows.</p>
+<p>Unconstrained decisions don't create freedom.</p>
+<p>They create noise.</p>
+<hr>
+<h2>The Metrics Still Look Great</h2>
+<p>That's what makes this dangerous.</p>
+<p>Dashboards continue to show:</p>
+<ul>
+<li>Velocity ↑</li>
+<li>Throughput ↑</li>
+<li>Cost per task ↓</li>
+</ul>
+<p>Because these are easy to measure.</p>
+<p>They fit reporting cycles.</p>
+<p>They map cleanly to team-level performance.</p>
+<p>But they miss what actually matters:</p>
+<ul>
+<li>Redundant work across teams</li>
+<li>Misaligned priorities</li>
+<li>System-level inconsistency</li>
+</ul>
+<p>So leadership pushes for more:</p>
+<ul>
+<li>More output</li>
+<li>More speed</li>
+<li>More AI adoption</li>
+</ul>
+<p>Without realizing they're scaling fragmentation.</p>
+<hr>
+<h2>The Bottleneck Has Moved</h2>
+<p>AI didn't eliminate constraints.</p>
+<p>It relocated them.</p>
+<p><strong>From engineering → to leadership.</strong></p>
+<p>Because now the hard problems are:</p>
+<ul>
+<li>Saying no when everything is possible</li>
+<li>Defining clear ownership boundaries</li>
+<li>Maintaining coherence across fast-moving teams</li>
+</ul>
+<p>Most organizations aren't built for this.</p>
+<p>They're designed to scale execution—not judgment.</p>
+<p>And most incentives still reward:</p>
+<ul>
+<li>Shipping more</li>
+<li>Moving faster</li>
+<li>Showing visible progress</li>
+</ul>
+<p>Not maintaining system coherence.</p>
+<p>So optimization becomes local.</p>
+<p>And fragmentation becomes inevitable.</p>
+<hr>
+<h2>What Effective Teams Are Doing Differently</h2>
+<p>The best teams aren't slowing AI down.</p>
+<p>They're tightening decision-making.</p>
+<p>Not through intent.</p>
+<p>Through structure.</p>
+<p>They introduce mechanisms such as:</p>
+<h3>Clear Domain Ownership</h3>
+<p>One team owns a problem space end-to-end.</p>
+<h3>Early Overlap Detection</h3>
+<p>Competing initiatives are surfaced and resolved before they ship.</p>
+<h3>Kill Criteria</h3>
+<p>Projects are actively shut down when duplication appears.</p>
+<h3>Architecture Gates</h3>
+<p>New systems must justify their existence—not just their value.</p>
+<h3>System-Level Metrics</h3>
+<p>Success is measured across the customer experience, not per team.</p>
+<p>In other words:</p>
+<blockquote>
+<p>They reintroduce friction—intentionally.</p>
+</blockquote>
+<hr>
+<h2>The Real Shift</h2>
+<p>You fixed low-quality code.</p>
+<p>That was the first problem.</p>
+<p>The deeper one remains:</p>
+<blockquote>
+<p>Execution is no longer the bottleneck. Decision-making is.</p>
+</blockquote>
+<hr>
+<h2>The Question That Matters Now</h2>
+<p>If your team can build almost anything—</p>
+<p>How do you decide what's worth building?</p>
+<p>Because in an AI-driven organization:</p>
+<ul>
+<li>Speed is abundant</li>
+<li>Output is easy</li>
+</ul>
+<p>But clarity is rare.</p>
+<hr>
+<h2>Closing Thought</h2>
+<p>AI didn't make organizations smarter.</p>
+<p>It made them faster.</p>
+<p>And speed without direction doesn't create advantage—</p>
+<p>It amplifies mistakes.</p>
+<p>In a world where almost anything can be built, competitive advantage doesn't come from building more.</p>
+<p>It comes from deciding—early and clearly—what <strong>not</strong> to build.</p>
+f:[["$","script",null,{"id":"article-schema","type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"The New Bottleneck in AI-Driven Organizations Isn't Code — It's Decisions\",\"description\":\"AI has dramatically reduced the cost of building software, but organizations are discovering a new bottleneck: decision-making. Learn why prioritization, ownership, and system coherence matter more than ever.\",\"datePublished\":\"2026-04-29\",\"dateModified\":\"2026-04-29\",\"author\":{\"@type\":\"Person\",\"name\":\"Jitendra Santosh Varma Kosuri\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Jitendra Santosh Varma Kosuri\",\"url\":\"https://portfolio.jsvkforge.com\"},\"image\":\"/images/articles/ai-decision-bottleneck.png\",\"url\":\"https://portfolio.jsvkforge.com/articles/the-new-bottleneck-in-ai-driven-organizations-isnt-code-its-decisions\"}"}}],["$","script",null,{"id":"breadcrumb-schema","type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://portfolio.jsvkforge.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Articles\",\"item\":\"https://portfolio.jsvkforge.com/articles\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"The New Bottleneck in AI-Driven Organizations Isn't Code — It's Decisions\",\"item\":\"https://portfolio.jsvkforge.com/articles/the-new-bottleneck-in-ai-driven-organizations-isnt-code-its-decisions\"}]}"}}],["$","article",null,{"children":[["$","header",null,{"className":"inner-header article-header","data-reveal":true,"children":[["$","p",null,{"className":"eyebrow","children":["AI Strategy"," · ",["$","time",null,{"dateTime":"2026-04-29","children":"29 Apr 2026"}]," · ","6 min read"]}],["$","h1",null,{"children":"The New Bottleneck in AI-Driven Organizations Isn't Code — It's Decisions"}],["$","p",null,{"className":"page-lead","children":"As AI accelerates execution, decision-making becomes the new organizational constraint."}],["$","p",null,{"className":"byline","children":["By ","Jitendra Santosh Varma Kosuri"]}]]}],["$","div",null,{"className":"article-prose","dangerouslySetInnerHTML":{"__html":"$19"}}]]}]]
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#181421"}]]
+11:null
+1a:I[622,[],"IconMark"]
+13:{"metadata":[["$","title","0",{"children":"The New Bottleneck in AI-Driven Organizations Isn't Code — It's Decisions | Jitendra Santosh Varma Kosuri"}],["$","meta","1",{"name":"description","content":"AI has dramatically reduced the cost of building software, but organizations are discovering a new bottleneck: decision-making. Learn why prioritization, ownership, and system coherence matter more than ever."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"keywords","content":"AI Strategy,Enterprise GenAI,Multi-Agent Systems,RAG Architecture,Enterprise AI,Solution Architecture,Platform Engineering,AI Transformation"}],["$","link","4",{"rel":"canonical","href":"https://portfolio.jsvkforge.com/articles/the-new-bottleneck-in-ai-driven-organizations-isnt-code-its-decisions"}],["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","6",{"name":"apple-mobile-web-app-title","content":"JSVK"}],["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","8",{"property":"og:title","content":"The New Bottleneck in AI-Driven Organizations Isn't Code — It's Decisions"}],["$","meta","9",{"property":"og:description","content":"AI has dramatically reduced the cost of building software, but organizations are discovering a new bottleneck: decision-making. Learn why prioritization, ownership, and system coherence matter more than ever."}],["$","meta","10",{"property":"og:url","content":"https://portfolio.jsvkforge.com/articles/the-new-bottleneck-in-ai-driven-organizations-isnt-code-its-decisions"}],["$","meta","11",{"property":"og:image","content":"https://portfolio.jsvkforge.com/images/articles/ai-decision-bottleneck.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"The New Bottleneck in AI-Driven Organizations Isn't Code — It's Decisions"}],["$","meta","15",{"property":"og:type","content":"article"}],["$","meta","16",{"property":"article:published_time","content":"2026-04-29"}],["$","meta","17",{"property":"article:section","content":"AI Strategy"}],["$","meta","18",{"property":"article:tag","content":"AI Strategy"}],["$","meta","19",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","20",{"name":"twitter:title","content":"The New Bottleneck in AI-Driven Organizations Isn't Code — It's Decisions"}],["$","meta","21",{"name":"twitter:description","content":"AI has dramatically reduced the cost of building software, but organizations are discovering a new bottleneck: decision-making. Learn why prioritization, ownership, and system coherence matter more than ever."}],["$","meta","22",{"name":"twitter:image","content":"https://portfolio.jsvkforge.com/images/articles/ai-decision-bottleneck.png"}],["$","link","23",{"rel":"icon","href":"/favicon.png"}],["$","link","24",{"rel":"apple-touch-icon","href":"/icons/ios/180.png"}],["$","$L1a","25",{}]],"error":null,"digest":"$undefined"}
+18:"$13:metadata"

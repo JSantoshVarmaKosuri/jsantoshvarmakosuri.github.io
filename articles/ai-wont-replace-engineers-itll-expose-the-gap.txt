@@ -1,0 +1,344 @@
+1:"$Sreact.fragment"
+2:I[6778,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-37714dd8283c9b9d.js"],"Navbar"]
+3:I[9766,[],""]
+4:I[8924,[],""]
+5:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","904","static/chunks/app/articles/%5Bslug%5D/page-fde6696f53539df5.js"],""]
+6:I[45,["619","static/chunks/619-ba102abea3e3d0e4.js","904","static/chunks/app/articles/%5Bslug%5D/page-fde6696f53539df5.js"],"default"]
+7:I[9622,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-37714dd8283c9b9d.js"],"Contact"]
+8:I[9274,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-37714dd8283c9b9d.js"],"SectionMotion"]
+9:I[7628,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-37714dd8283c9b9d.js"],"SWRegistry"]
+d:I[7150,[],""]
+:HL["/_next/static/media/79f0f365efbf4f90-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/072e8ea827d16c36.css","style"]
+0:{"P":null,"b":"GxXc1LtFFpYj4jEYtv5uW","p":"","c":["","articles","ai-wont-replace-engineers-itll-expose-the-gap"],"i":false,"f":[[["",{"children":["articles",{"children":[["slug","ai-wont-replace-engineers-itll-expose-the-gap","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/072e8ea827d16c36.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n  try {\n    if (localStorage.getItem(\"jsvk-theme\") === \"light\") {\n      document.documentElement.dataset.theme = \"light\";\n      document.querySelector('meta[name=\"theme-color\"]')?.setAttribute(\"content\", \"#fff6e5\");\n    }\n  } catch {}\n\n  // Preload only the cover that matches the saved theme and the mobile crop.\n  if (location.pathname === \"/\") {\n    const cover = document.documentElement.dataset.theme === \"light\" ? \"light\" : \"cover\";\n    const size = matchMedia(\"(max-width: 640px)\").matches ? \"-small\" : \"\";\n    const hint = document.createElement(\"link\");\n    hint.rel = \"preload\";\n    hint.as = \"image\";\n    hint.type = \"image/avif\";\n    hint.fetchPriority = \"high\";\n    hint.href = \"/images/cover-story/\" + cover + size + \".avif\";\n    document.head.appendChild(hint);\n  }\n"}}]}],["$","body",null,{"className":"__variable_c62acc __variable_c12c46","children":[["$","a",null,{"href":"#main-content","className":"skip-to-content","children":"Skip to content"}],["$","$L2",null,{}],["$","main",null,{"id":"main-content","tabIndex":-1,"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"inner-page","children":[["$","header",null,{"className":"inner-header","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"page-lead","children":"The page you’re looking for may have moved."}]]}],["$","$L5",null,{"href":"/","className":"action","children":"Back to the portfolio"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"cover-story","id":"contact","children":["$","div",null,{"className":"bottom","children":[["$","div",null,{"children":[["$","h2",null,{"className":"rubric","children":["Let’s talk",["$","span",null,{"children":"."}]]}],["$","p",null,{"children":["Jitendra Santosh Varma Kosuri"," · ","Hyderabad, India"]}]]}],["$","div",null,{"className":"contact-links","children":[["$","a",null,{"href":"mailto:hello@jsvkforge.com","children":["hello@jsvkforge.com"," ",["$","$L6",null,{"ref":"$undefined","iconNode":[["path",{"d":"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7","key":"132q7q"}],["rect",{"x":"2","y":"4","width":"20","height":"16","rx":"2","key":"izxlao"}]],"className":"lucide-mail","aria-hidden":"true"}]]}],["$","div",null,{"children":[["$","a","GitHub",{"href":"https://github.com/JSantoshVarmaKosuri","target":"_blank","rel":"noopener noreferrer","children":["GitHub"," ",["$","$L6",null,{"ref":"$undefined","iconNode":[["path",{"d":"M7 7h10v10","key":"1tivn9"}],["path",{"d":"M7 17 17 7","key":"1vkiza"}]],"className":"lucide-arrow-up-right","aria-hidden":"true"}]]}],["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/jitendrasantoshvarmakosuri","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn"," ",["$","$L6",null,{"ref":"$undefined","iconNode":"$0:f:0:1:1:props:children:1:props:children:1:props:children:3:props:children:props:children:1:props:children:1:props:children:0:props:children:2:props:iconNode","className":"lucide-arrow-up-right","aria-hidden":"true"}]]}]]}]]}],["$","$L7",null,{}]]}]}],["$","$L8",null,{}],["$","$L9",null,{}]]}]]}]]}],{"children":["articles",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","ai-wont-replace-engineers-itll-expose-the-gap","d"],["$","$1","c",{"children":[null,["$","div",null,{"className":"inner-page reading-page","children":[["$","$L5",null,{"className":"text-link crumb","href":"/articles","children":[["$","$L6",null,{"ref":"$undefined","iconNode":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]],"className":"lucide-arrow-left","size":16,"aria-hidden":"true"}]," All writing"]}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$La",[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}],{"children":["__PAGE__","$Lb",{},null,false]},null,false]},null,false]},null,false],"$Lc",false]],"m":"$undefined","G":["$d",[]],"s":false,"S":true}
+f:I[4431,[],"OutletBoundary"]
+11:I[5278,[],"AsyncMetadataOutlet"]
+13:I[4431,[],"ViewportBoundary"]
+15:I[4431,[],"MetadataBoundary"]
+16:"$Sreact.suspense"
+a:["$","section",null,{"className":"inner-header","children":[["$","h1",null,{"children":"Article not found"}],["$","p",null,{"className":"page-lead","children":"This article may have been moved or removed."}],["$","$L5",null,{"href":"/articles","className":"action","children":"Browse writing"}]]}]
+b:["$","$1","c",{"children":["$Le",null,["$","$Lf",null,{"children":["$L10",["$","$L11",null,{"promise":"$@12"}]]}]]}]
+c:["$","$1","h",{"children":[null,[["$","$L13",null,{"children":"$L14"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L15",null,{"children":["$","div",null,{"hidden":true,"children":["$","$16",null,{"fallback":null,"children":"$L17"}]}]}]]}]
+18:T2245,<blockquote>
+<p>"Bro, this worked first try."</p>
+</blockquote>
+<p>A junior engineer on the team opened a pull request in about two hours.</p>
+<p>Prompt → Agent → Done.</p>
+<p>Using tools like Cursor and Claude Code, they:</p>
+<ul>
+<li>Built APIs</li>
+<li>Wired services together</li>
+<li>Handled "edge cases"</li>
+</ul>
+<p>The code looked clean.</p>
+<p><strong>LGTM 👍 Merged.</strong></p>
+<p>Three days later:</p>
+<ul>
+<li>The system is slower</li>
+<li>Infrastructure costs are creeping up</li>
+<li>Random bugs keep showing up</li>
+<li>Fixes are breaking unrelated flows</li>
+</ul>
+<p>Nothing is obviously broken.</p>
+<p>No crashes.</p>
+<p>No red alerts.</p>
+<p>Just constant friction.</p>
+<p><strong>Death by a thousand small bugs.</strong></p>
+<hr>
+<h2>Let's Zoom In on What Actually Happened</h2>
+<p>Here's a simplified version of the system:</p>
+<pre><code class="language-text">Client → API → Worker → External Service → Database
+</code></pre>
+<p>Sounds normal.</p>
+<p>But underneath:</p>
+<ul>
+<li>The API recomputed the same response for every request</li>
+<li>The worker recomputed it again "just to be safe"</li>
+<li>External service calls were never cached</li>
+<li>State was stored in both the API layer and the worker</li>
+</ul>
+<h3>What That Caused</h3>
+<ul>
+<li>3× duplicate computation per request</li>
+<li>~40% increase in latency under load</li>
+<li>Rising infrastructure costs from repeated external calls</li>
+<li>State drift leading to inconsistent behavior</li>
+</ul>
+<p>None of this appeared in the pull request review.</p>
+<p>Because locally:</p>
+<blockquote>
+<p>The code worked.</p>
+</blockquote>
+<hr>
+<h2>What Actually Went Wrong?</h2>
+<p>Not:</p>
+<blockquote>
+<p>AI wrote bad code.</p>
+</blockquote>
+<p>The issue was more specific.</p>
+<p>There was:</p>
+<ul>
+<li>No clear ownership of data</li>
+<li>No control over where computation happens</li>
+<li>No visibility into repeated work</li>
+</ul>
+<p>And most importantly:</p>
+<blockquote>
+<p>No one reviewed the system as a system.</p>
+</blockquote>
+<hr>
+<h2>The Problem Nobody Says Out Loud</h2>
+<p>We've made it possible to produce working code without fully understanding the system behind it.</p>
+<p>And that changes how people build software.</p>
+<h3>Before</h3>
+<p>You had to think through structure to make progress.</p>
+<h3>Now</h3>
+<p>You can generate progress without thinking through structure.</p>
+<p>And that gap is where problems begin.</p>
+<hr>
+<h2>What People Call "AI Engineering" Is Still Engineering</h2>
+<p>Under all the prompts, agents, and copilots, nothing fundamental has changed.</p>
+<p>Good systems still depend on:</p>
+<ul>
+<li>How data is structured</li>
+<li>How data flows</li>
+<li>How decisions are made</li>
+<li>How behavior is controlled</li>
+</ul>
+<p>AI didn't remove these requirements.</p>
+<p>It simply made them easier to ignore.</p>
+<hr>
+<h2>Let's Break That Down</h2>
+<h3>🧠 Data Structures (What Actually Matters)</h3>
+<p>Not:</p>
+<ul>
+<li>Reversing a linked list</li>
+<li>Memorizing interview questions</li>
+</ul>
+<p>But:</p>
+<ul>
+<li>Where does data live?</li>
+<li>Who owns it?</li>
+<li>Why is it being copied?</li>
+<li>Why is this query slow?</li>
+</ul>
+<p>In the example:</p>
+<ul>
+<li>Data existed in multiple layers</li>
+<li>There was no single source of truth</li>
+<li>Duplication created inconsistency</li>
+</ul>
+<p>That's not an edge case.</p>
+<p>That's a structural flaw.</p>
+<hr>
+<h3>⚙️ Algorithms (What Actually Matters)</h3>
+<p>Not:</p>
+<ul>
+<li>Solving Dijkstra's algorithm on a whiteboard</li>
+</ul>
+<p>But:</p>
+<ul>
+<li>Why does this API degrade under load?</li>
+<li>Why is the agent looping excessively?</li>
+<li>Why did infrastructure costs suddenly spike?</li>
+</ul>
+<p>In the system:</p>
+<ul>
+<li>Execution paths were inefficient</li>
+<li>Decisions weren't bounded</li>
+<li>Expensive operations had no guardrails</li>
+</ul>
+<p>The result:</p>
+<blockquote>
+<p>The system worked—but inefficiently and unpredictably.</p>
+</blockquote>
+<hr>
+<h3>🧱 Design Patterns (What Actually Matters)</h3>
+<p>Not:</p>
+<ul>
+<li>Memorizing patterns from a catalog</li>
+</ul>
+<p>But:</p>
+<ul>
+<li>Separating responsibilities</li>
+<li>Isolating logic</li>
+<li>Making behavior predictable</li>
+</ul>
+<p>Without these principles:</p>
+<ul>
+<li>Logic leaks across layers</li>
+<li>Fixes pile on top of fixes</li>
+<li>Debugging becomes guesswork</li>
+</ul>
+<hr>
+<h3>🌐 System Thinking (The Real Skill)</h3>
+<p>This is the difference between:</p>
+<blockquote>
+<p>"It works."</p>
+</blockquote>
+<p>and</p>
+<blockquote>
+<p>"It will keep working."</p>
+</blockquote>
+<p>Questions that matter:</p>
+<ul>
+<li>What happens under load?</li>
+<li>Where does this fail first?</li>
+<li>What happens if one component goes down?</li>
+<li>Why is this difficult to debug?</li>
+</ul>
+<p>If you're not asking these questions:</p>
+<p>You're not designing a system.</p>
+<p>You're assembling one.</p>
+<hr>
+<h2>Why This Matters More Now—Not Less</h2>
+<h3>Before AI</h3>
+<p>You built everything manually.</p>
+<p>Structure was unavoidable.</p>
+<h3>After AI</h3>
+<p>AI builds things quickly.</p>
+<p>Structure feels optional.</p>
+<p>And many engineers are skipping it.</p>
+<hr>
+<h2>That's Why the Bugs Don't Stop</h2>
+<p>Not major outages.</p>
+<p>Not catastrophic failures.</p>
+<p>Small things:</p>
+<ul>
+<li>Missed edge cases</li>
+<li>Inefficient execution paths</li>
+<li>Hidden coupling</li>
+<li>Unpredictable behavior</li>
+</ul>
+<p>And they slip through because:</p>
+<ul>
+<li>Pull requests are larger</li>
+<li>Generated code is trusted too easily</li>
+<li>Reviews focus on syntax instead of systems</li>
+<li>Leads don't have time to trace every path</li>
+</ul>
+<p>The result:</p>
+<blockquote>
+<p>The system degrades quietly.</p>
+</blockquote>
+<hr>
+<h2>A Quick Note: AI Isn't the Enemy</h2>
+<p>Used correctly, AI is a force multiplier.</p>
+<p>It can:</p>
+<ul>
+<li>Accelerate prototyping</li>
+<li>Reduce boilerplate</li>
+<li>Explore solution spaces faster</li>
+<li>Increase engineering velocity</li>
+</ul>
+<p>Strong engineers become faster with AI.</p>
+<p>But weak structure gets amplified too.</p>
+<blockquote>
+<p>AI scales output—good or bad.</p>
+</blockquote>
+<hr>
+<h2>Two Engineers, Same Tools</h2>
+<h3>Engineer A</h3>
+<ul>
+<li>Generates everything</li>
+<li>Merges large pull requests</li>
+<li>Trusts output by default</li>
+</ul>
+<p><strong>Result</strong></p>
+<ul>
+<li>Constant small bugs</li>
+<li>Growing system complexity</li>
+<li>Increasing operational friction</li>
+</ul>
+<hr>
+<h3>Engineer B</h3>
+<ul>
+<li>Generates quickly</li>
+<li>Rewrites critical paths</li>
+<li>Reviews data flow</li>
+<li>Reviews control flow</li>
+<li>Questions assumptions</li>
+</ul>
+<p><strong>Result</strong></p>
+<ul>
+<li>Stable systems</li>
+<li>Predictable behavior</li>
+<li>Sustainable velocity</li>
+</ul>
+<p>The difference isn't tooling.</p>
+<p>It's understanding.</p>
+<hr>
+<h2>How to Review AI-Generated Code</h2>
+<p>Before approving a pull request, ask:</p>
+<h3>Data</h3>
+<ul>
+<li>Where is the source of truth?</li>
+<li>Is data duplicated anywhere?</li>
+</ul>
+<h3>Computation</h3>
+<ul>
+<li>Is anything being recomputed unnecessarily?</li>
+<li>Can results be cached?</li>
+</ul>
+<h3>Control Flow</h3>
+<ul>
+<li>Are retries bounded?</li>
+<li>Are loops bounded?</li>
+<li>What are the failure paths?</li>
+</ul>
+<h3>System Behavior</h3>
+<ul>
+<li>What happens under load?</li>
+<li>What happens if a dependency fails?</li>
+<li>What happens if latency spikes?</li>
+</ul>
+<p>If you can't answer these questions:</p>
+<blockquote>
+<p>You're not done reviewing.</p>
+</blockquote>
+<hr>
+<h2>So What Should You Actually Do?</h2>
+<p>Don't spend all your time grinding random algorithm questions.</p>
+<p>That's not the point.</p>
+<p>Instead:</p>
+<ul>
+<li>Trace requests end-to-end (API → Service → Database → Response)</li>
+<li>Study logs and metrics, not just code</li>
+<li>Break features into small, testable units</li>
+<li>Keep pull requests small enough to reason about</li>
+<li>Ask "What breaks?" before asking "Does it work?"</li>
+</ul>
+<hr>
+<h2>Use AI Like an Amplifier</h2>
+<p>The right sequence is:</p>
+<pre><code class="language-text">Generate → Analyze
+Build → Restructure
+Ship → Stress Test
+</code></pre>
+<p>Not:</p>
+<pre><code class="language-text">Generate → Merge → Hope
+</code></pre>
+<hr>
+<h2>Final Thought</h2>
+<p>AI won't replace engineers.</p>
+<p>But it will expose:</p>
+<ul>
+<li>Who understands systems</li>
+<li>And who simply generates them</li>
+</ul>
+<p>In a world where everyone can generate code:</p>
+<p>The advantage shifts to engineers who can:</p>
+<ul>
+<li>Debug systems</li>
+<li>Shape architectures</li>
+<li>Control complexity</li>
+<li>Understand trade-offs</li>
+</ul>
+<p>Because code generation is becoming abundant.</p>
+<p>System thinking is not.</p>
+e:[["$","script",null,{"id":"article-schema","type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"AI Won't Replace Engineers: It'll Expose the Gap\",\"description\":\"AI coding tools can generate working software faster than ever, but they can't replace engineering judgment. Learn why system design, data ownership, architecture, and debugging matter more in the age of AI-assisted development.\",\"datePublished\":\"2026-04-25\",\"dateModified\":\"2026-04-25\",\"author\":{\"@type\":\"Person\",\"name\":\"Jitendra Santosh Varma Kosuri\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Jitendra Santosh Varma Kosuri\",\"url\":\"https://portfolio.jsvkforge.com\"},\"image\":\"/images/articles/ai-wont-replace-engineers.png\",\"url\":\"https://portfolio.jsvkforge.com/articles/ai-wont-replace-engineers-itll-expose-the-gap\"}"}}],["$","script",null,{"id":"breadcrumb-schema","type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://portfolio.jsvkforge.com\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Articles\",\"item\":\"https://portfolio.jsvkforge.com/articles\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"AI Won't Replace Engineers: It'll Expose the Gap\",\"item\":\"https://portfolio.jsvkforge.com/articles/ai-wont-replace-engineers-itll-expose-the-gap\"}]}"}}],["$","article",null,{"children":[["$","header",null,{"className":"inner-header article-header","data-reveal":true,"children":[["$","p",null,{"className":"eyebrow","children":["AI Engineering"," · ",["$","time",null,{"dateTime":"2026-04-25","children":"25 Apr 2026"}]," · ","7 min read"]}],["$","h1",null,{"children":"AI Won't Replace Engineers: It'll Expose the Gap"}],["$","p",null,{"className":"page-lead","children":"AI makes code generation abundant. System thinking becomes the differentiator."}],["$","p",null,{"className":"byline","children":["By ","Jitendra Santosh Varma Kosuri"]}]]}],["$","div",null,{"className":"article-prose","dangerouslySetInnerHTML":{"__html":"$18"}}]]}]]
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#181421"}]]
+10:null
+19:I[622,[],"IconMark"]
+12:{"metadata":[["$","title","0",{"children":"AI Won't Replace Engineers: It'll Expose the Gap | Jitendra Santosh Varma Kosuri"}],["$","meta","1",{"name":"description","content":"AI coding tools can generate working software faster than ever, but they can't replace engineering judgment. Learn why system design, data ownership, architecture, and debugging matter more in the age of AI-assisted development."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"keywords","content":"AI Engineering,Enterprise GenAI,Multi-Agent Systems,RAG Architecture,Enterprise AI,Solution Architecture,Platform Engineering,AI Transformation"}],["$","link","4",{"rel":"canonical","href":"https://portfolio.jsvkforge.com/articles/ai-wont-replace-engineers-itll-expose-the-gap"}],["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","6",{"name":"apple-mobile-web-app-title","content":"JSVK"}],["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","8",{"property":"og:title","content":"AI Won't Replace Engineers: It'll Expose the Gap"}],["$","meta","9",{"property":"og:description","content":"AI coding tools can generate working software faster than ever, but they can't replace engineering judgment. Learn why system design, data ownership, architecture, and debugging matter more in the age of AI-assisted development."}],["$","meta","10",{"property":"og:url","content":"https://portfolio.jsvkforge.com/articles/ai-wont-replace-engineers-itll-expose-the-gap"}],["$","meta","11",{"property":"og:image","content":"https://portfolio.jsvkforge.com/images/articles/ai-wont-replace-engineers.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"AI Won't Replace Engineers: It'll Expose the Gap"}],["$","meta","15",{"property":"og:type","content":"article"}],["$","meta","16",{"property":"article:published_time","content":"2026-04-25"}],["$","meta","17",{"property":"article:section","content":"AI Engineering"}],["$","meta","18",{"property":"article:tag","content":"AI Engineering"}],["$","meta","19",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","20",{"name":"twitter:title","content":"AI Won't Replace Engineers: It'll Expose the Gap"}],["$","meta","21",{"name":"twitter:description","content":"AI coding tools can generate working software faster than ever, but they can't replace engineering judgment. Learn why system design, data ownership, architecture, and debugging matter more in the age of AI-assisted development."}],["$","meta","22",{"name":"twitter:image","content":"https://portfolio.jsvkforge.com/images/articles/ai-wont-replace-engineers.png"}],["$","link","23",{"rel":"icon","href":"/favicon.png"}],["$","link","24",{"rel":"apple-touch-icon","href":"/icons/ios/180.png"}],["$","$L19","25",{}]],"error":null,"digest":"$undefined"}
+17:"$12:metadata"
