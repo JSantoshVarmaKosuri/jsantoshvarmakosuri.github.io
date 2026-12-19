@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>JSVK</title>
+  <rect fill="#ffca42" width="32" height="32" rx="7"/>
+  <g fill="#190f25">
+    <path d="M4 15V11Q3 5 10 4L9 2Q15 3 18 2Q23 1 25 5Q29 6 28 14L25 16L23 9Q17 11 10 9Q7 10 7 16Z"/>
+    <path d="M4 16L7 17Q8 23 12 23Q16 18 20 23Q24 23 25 17L28 16C28 25 23 30 16 30S4 25 4 16Z"/>
+    <path d="M2 13Q8 12 16 13Q24 12 30 13V16L28 17Q27 22 23 22H20Q17 22 16 17Q15 22 12 22H9Q5 22 4 17L2 16Z"/>
+  </g>
+  <path fill="#fff6db" d="M7 15H14L13 18Q13 19 11 19H9Q7 19 7 15ZM18 15H25Q25 19 23 19H21Q19 19 19 18Z"/>
+  <path fill="#ffca42" d="M12 24Q16 23 20 24Q16 28 12 24Z"/>
+  <path fill="#fff6db" d="M26 1L27.6 5.4L32 7L27.6 8.4L26 13L24.4 8.4L20 7L24.4 5.4Z"/>
+</svg>

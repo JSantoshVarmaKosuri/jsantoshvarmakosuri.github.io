@@ -1,12 +1,13 @@
-const STATIC_CACHE = "jsvk-ink-and-gold-v5";
+const STATIC_CACHE = "jsvk-ink-and-gold-v6";
 
 const PRECACHE_URLS = [
   "/",
   "/career",
   "/beyond-work",
-  "/manifest.webmanifest",
-  "/icons/android/launchericon-192x192.png",
-  "/icons/android/launchericon-512x512.png",
+  "/manifest.webmanifest?v=6",
+  "/favicon.svg",
+  "/icons/android/launchericon-192x192.png?v=6",
+  "/icons/android/launchericon-512x512.png?v=6",
 ];
 
 self.addEventListener("install", (event) => {
