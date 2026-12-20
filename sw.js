@@ -1,4 +1,4 @@
-const STATIC_CACHE = "jsvk-ink-and-gold-v7";
+const STATIC_CACHE = "jsvk-ink-and-gold-v8";
 
 const PRECACHE_URLS = [
   "/",
@@ -13,7 +13,7 @@ const PRECACHE_URLS = [
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(STATIC_CACHE).then(async (cache) => {
-      await cache.addAll(PRECACHE_URLS);
+      await cache.addAll(PRECACHE_URLS.map(url => new Request(url, { cache: "reload" })));
       await self.skipWaiting();
     }),
   );
