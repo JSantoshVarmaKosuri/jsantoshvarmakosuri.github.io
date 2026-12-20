@@ -1,4 +1,4 @@
-const STATIC_CACHE = "jsvk-ink-and-gold-v6";
+const STATIC_CACHE = "jsvk-ink-and-gold-v7";
 
 const PRECACHE_URLS = [
   "/",
