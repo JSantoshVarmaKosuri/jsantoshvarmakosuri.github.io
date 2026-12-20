@@ -7,7 +7,7 @@ Hyderabad, India | [hello@jsvkforge.com](mailto:hello@jsvkforge.com) | [portfoli
 
 ## Professional summary
 
-Solution architect with **15+ years** in software engineering across **20+ enterprise projects** and **8+ industries**. Designed systems for **10+ AI initiatives**, including live voice intelligence, multi-agent modernization and enterprise search. Enabled **1,000+ engineers** through technical training, mentoring and architecture reviews.
+Solution architect with **15+ years** in software engineering across **20+ enterprise projects** and **8+ industries**. Designed systems for **10+ AI initiatives**, including AIOps, voice intelligence, multi-agent orchestration and enterprise search. Enabled **1,000+ engineers** through training, mentoring and architecture reviews.
 
 ## Certification
 
@@ -19,17 +19,17 @@ Solution architect with **15+ years** in software engineering across **20+ enter
 
 **Solution Architect** | Enterprise AI and GenAI | Hyderabad, India | Jan 2024 - Present
 
-- **Voice intelligence (2026).** Designed and built a Microsoft Teams listener end to end. It surfaces insights during calls and turns product decisions into backlog items for review. Integrated Microsoft Entra ID for identity, Deepgram for streaming speech-to-text and ElevenLabs for text-to-speech.
-- **Multi-agent modernization.** Designed a Kafka-based orchestration framework that maps code dependencies and assigns independent migration tasks to agents in parallel. Engineers review the combined code changes before accepting them.
-- **Enterprise search.** Built retrieval-augmented generation (RAG) pipelines with document ingestion, knowledge graphs and OpenSearch. Combined keyword and vector search to ground model responses in enterprise documents, even when users phrase a question differently from the source.
-- **AI-assisted software development lifecycle (SDLC).** Designed a platform that expands requirements, detects duplicate work and drafts issues. Teams carry the agreed scope through implementation, testing, documentation and delivery.
-- **Jira integration.** Contributed to [AI Jeannie](https://marketplace.atlassian.com/apps/1232950/ai-jeannie?tab=overview) for Jira Cloud. The app turns project definitions into epics and user stories and drafts acceptance criteria and sequence diagrams.
+- **Voice intelligence (2026).** Built a Microsoft Teams listener that surfaces live insights and turns decisions into product backlog items. Integrated Microsoft Entra ID for identity, Deepgram for streaming speech recognition and ElevenLabs for speech synthesis.
+- **Multi-agent modernization.** Designed a Kafka-based orchestration framework that maps code dependencies, assigns parallel migration tasks and combines agent-generated patches for engineering review.
+- **Enterprise search.** Built retrieval-augmented generation (RAG) pipelines with document ingestion, knowledge graphs and OpenSearch. Combined keyword and vector search to ground answers in enterprise documents.
+- **AI-assisted software development lifecycle (SDLC).** Designed a platform to refine requirements, detect duplicate work and carry acceptance criteria through issue creation, coding, testing, documentation and delivery.
+- **Enterprise product management.** Contributed to [AI Jeannie](https://marketplace.atlassian.com/apps/1232950/ai-jeannie?tab=overview) for Jira Cloud, which turns project definitions into epics, user stories, acceptance criteria and sequence diagrams.
 
-## Architecture leadership
+## Customer delivery and architecture leadership
 
-- Lead architecture reviews and AI governance discussions with engineering and business leaders. Develop modernization proposals and explore AI applications with EPAM Garage.
-- Design controls for agent workflows using Agent2Agent (A2A) for task exchange, AgentMesh for identity and delegated permissions, and NVIDIA OpenShell for sandboxed execution.
-- Speak at internal and external events on multi-agent orchestration and distributed systems. Coach engineers on reviewing AI-generated code and integrating it into delivery workflows.
+- **AIOps and DevOps.** Designed and delivered a customer solution spanning Azure and AWS CI/CD pipelines, Datadog root cause analysis (RCA) and self-healing workflows. Built a chatbot so teams could query Datadog insights in natural language.
+- **Agent architecture.** Design agent workflows with AgentMesh for identity and delegated permissions, Agent2Agent (A2A) for task exchange and NVIDIA OpenShell for sandboxed execution.
+- Lead architecture and AI governance reviews, develop modernization proposals and explore AI use cases with EPAM Garage. Speak at internal and external events on multi-agent orchestration and coach engineers on evaluating AI-generated code.
 
 ---
 
@@ -63,15 +63,17 @@ Solution architect with **15+ years** in software engineering across **20+ enter
 
 **Generative AI (GenAI)** | Large language models (LLMs), agentic AI, context engineering, LangGraph, LangChain, Microsoft Agent Framework, Amazon Bedrock AgentCore, OpenAI, Azure OpenAI
 
-**AI infrastructure and security** | Model Context Protocol (MCP), agent orchestration, OAuth 2.0, single sign-on (SSO), role-based access control (RBAC), Microsoft Entra ID
+**Agent tooling and security** | AgentMesh, NVIDIA OpenShell, Agent2Agent (A2A), Model Context Protocol (MCP), OAuth 2.0, SSO, RBAC, Microsoft Entra ID
 
-**Cloud and platform engineering** | AWS, Lambda, API Gateway, event-driven architecture, microservices, Apache Kafka, RabbitMQ, Docker, Kubernetes, CI/CD
+**Cloud and operations** | Microsoft Azure, AWS, Lambda, API Gateway, DevOps, CI/CD, Datadog, observability, AIOps, self-healing automation, business operations (BizOps)
+
+**Distributed systems** | Event-driven microservices, Apache Kafka, RabbitMQ, Docker, Kubernetes
 
 **Application and data engineering** | Python, FastAPI, TypeScript, Node.js, React, Next.js, Angular, SQL, PostgreSQL, Redis, MongoDB, DynamoDB, OpenSearch
 
 ## Research and writing
 
-Published [The 6 Dimensions of AI Systems](https://www.linkedin.com/pulse/6-dimensions-ai-systems-jitendra-santosh-varma-kosuri-m85vc) and [Architecture Before AI](https://www.linkedin.com/pulse/architecture-before-ai-how-local-model-built-100100-portfolio-kosuri-4ykxc). Built a local AI lab to run coding models. Research interests include small language models (SLMs), reusable engineering workflows in hyperfactories and the limits of autonomous delivery in dark factories.
+Published [The 6 Dimensions of AI Systems](https://www.linkedin.com/pulse/6-dimensions-ai-systems-jitendra-santosh-varma-kosuri-m85vc) and [Architecture Before AI](https://www.linkedin.com/pulse/architecture-before-ai-how-local-model-built-100100-portfolio-kosuri-4ykxc). Built a local AI lab to run coding models. Research interests include small language models (SLMs), agentic search, hyperfactories and autonomous software delivery in dark factories.
 
 ## Education
 
