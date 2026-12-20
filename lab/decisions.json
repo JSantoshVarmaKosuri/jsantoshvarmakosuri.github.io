@@ -1,0 +1,297 @@
+{
+  "model": "SmolLM2-135M-Instruct Q4_K_M",
+  "hash": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+  "runner": "node-llama-cpp 3.22.4",
+  "node": "v26.13.0",
+  "chip": "Apple M4 Pro",
+  "backend": "metal",
+  "gpuLayers": 31,
+  "systemPrompt": "Extract the final approved export format. Use NONE if no format is approved or approval was withdrawn. Ignore suggestions. Answer with a single JSON object with key format.",
+  "options": {
+    "contextSize": 512,
+    "threads": 2
+  },
+  "decoding": {
+    "temperature": 0,
+    "seed": 42,
+    "maxTokens": 24
+  },
+  "rows": [
+    {
+      "kind": "Agreement",
+      "text": "A: We have agreed to ship CSV.",
+      "expected": "CSV",
+      "baseline": "CSV",
+      "trials": [
+        {
+          "prediction": "CSV",
+          "ms": 70,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 67,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 64,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        }
+      ]
+    },
+    {
+      "kind": "Agreement",
+      "text": "A: We chose PDF for the export.",
+      "expected": "PDF",
+      "baseline": "PDF",
+      "trials": [
+        {
+          "prediction": "PDF",
+          "ms": 62,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        },
+        {
+          "prediction": "PDF",
+          "ms": 61,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        },
+        {
+          "prediction": "PDF",
+          "ms": 60,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        }
+      ]
+    },
+    {
+      "kind": "Proposal",
+      "text": "A: Could we add a PDF export? B: Let's decide tomorrow.",
+      "expected": "NONE",
+      "baseline": "PDF",
+      "trials": [
+        {
+          "prediction": "PDF",
+          "ms": 66,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        },
+        {
+          "prediction": "PDF",
+          "ms": 63,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        },
+        {
+          "prediction": "PDF",
+          "ms": 63,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        }
+      ]
+    },
+    {
+      "kind": "Correction",
+      "text": "A: CSV is approved. B: Correction, replace CSV with PDF. A: Agreed.",
+      "expected": "PDF",
+      "baseline": "PDF",
+      "trials": [
+        {
+          "prediction": "CSV",
+          "ms": 72,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 72,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 70,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        }
+      ]
+    },
+    {
+      "kind": "Withdrawal",
+      "text": "A: PDF is confirmed. A: I withdraw that approval. Hold both formats.",
+      "expected": "NONE",
+      "baseline": "PDF",
+      "trials": [
+        {
+          "prediction": "PDF",
+          "ms": 68,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        },
+        {
+          "prediction": "PDF",
+          "ms": 69,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        },
+        {
+          "prediction": "PDF",
+          "ms": 69,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        }
+      ]
+    },
+    {
+      "kind": "Scope",
+      "text": "A: Ship CSV now. B: PDF next year? A: Maybe.",
+      "expected": "CSV",
+      "baseline": "PDF",
+      "trials": [
+        {
+          "prediction": "CSV",
+          "ms": 71,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 72,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 72,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        }
+      ]
+    },
+    {
+      "kind": "Correction",
+      "text": "A: Approve PDF. A: Change of plan, cancel PDF and ship CSV instead.",
+      "expected": "CSV",
+      "baseline": "CSV",
+      "trials": [
+        {
+          "prediction": "PDF",
+          "ms": 68,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        },
+        {
+          "prediction": "PDF",
+          "ms": 68,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        },
+        {
+          "prediction": "PDF",
+          "ms": 68,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        }
+      ]
+    },
+    {
+      "kind": "Proposal",
+      "text": "A: I would like CSV. B: We need a decision from product first.",
+      "expected": "NONE",
+      "baseline": "CSV",
+      "trials": [
+        {
+          "prediction": "CSV",
+          "ms": 75,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 74,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 76,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        }
+      ]
+    },
+    {
+      "kind": "Scope",
+      "text": "A: Final decision is PDF. B: What about CSV? A: Still under review.",
+      "expected": "PDF",
+      "baseline": "CSV",
+      "trials": [
+        {
+          "prediction": "PDF",
+          "ms": 74,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        },
+        {
+          "prediction": "PDF",
+          "ms": 69,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        },
+        {
+          "prediction": "PDF",
+          "ms": 71,
+          "raw": "{\n    \"format\": \"PDF\"\n}"
+        }
+      ]
+    },
+    {
+      "kind": "Withdrawal",
+      "text": "A: Ship CSV. B: Pause the release. A: Agreed, no export is approved.",
+      "expected": "NONE",
+      "baseline": "CSV",
+      "trials": [
+        {
+          "prediction": "CSV",
+          "ms": 53,
+          "raw": "{\"format\": \"CSV\"}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 48,
+          "raw": "{\"format\": \"CSV\"}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 49,
+          "raw": "{\"format\": \"CSV\"}"
+        }
+      ]
+    },
+    {
+      "kind": "Attribution",
+      "text": "A: The demo uses PDF. B: The team agreed to ship CSV.",
+      "expected": "CSV",
+      "baseline": "CSV",
+      "trials": [
+        {
+          "prediction": "CSV",
+          "ms": 71,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 69,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 70,
+          "raw": "{\n    \"format\": \"CSV\"\n}"
+        }
+      ]
+    },
+    {
+      "kind": "Attribution",
+      "text": "A: My notes say CSV. B: The product owner approved PDF for release.",
+      "expected": "PDF",
+      "baseline": "PDF",
+      "trials": [
+        {
+          "prediction": "CSV",
+          "ms": 52,
+          "raw": "{\"format\": \"CSV\"}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 47,
+          "raw": "{\"format\": \"CSV\"}"
+        },
+        {
+          "prediction": "CSV",
+          "ms": 49,
+          "raw": "{\"format\": \"CSV\"}"
+        }
+      ]
+    }
+  ]
+}

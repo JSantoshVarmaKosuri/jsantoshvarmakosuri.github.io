@@ -16,6 +16,45 @@
     <loc>https://portfolio.jsvkforge.com/principles</loc>
   </url>
   <url>
+    <loc>https://portfolio.jsvkforge.com/beyond-work/dnd</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/beyond-work/board-games</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/beyond-work/astronomy</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/beyond-work/physics</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/beyond-work/mythology</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/beyond-work/comic-books</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/beyond-work/animation</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/beyond-work/fiction</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/beyond-work/game-development</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/beyond-work/pc-building</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/beyond-work/gamer</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/beyond-work/geopolitics</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/beyond-work/investing</loc>
+  </url>
+  <url>
     <loc>https://portfolio.jsvkforge.com/research/hyperfactories</loc>
   </url>
   <url>
@@ -26,6 +65,12 @@
   </url>
   <url>
     <loc>https://portfolio.jsvkforge.com/research/personal-ai-lab</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/research/autonomous-bizops</loc>
+  </url>
+  <url>
+    <loc>https://portfolio.jsvkforge.com/research/modernization-benchmark</loc>
   </url>
   <url>
     <loc>https://portfolio.jsvkforge.com/work/voice-intelligence</loc>
@@ -62,6 +107,6 @@
   </url>
   <url>
     <loc>https://portfolio.jsvkforge.com/articles/claude-mythos-industry-grade-reality-check</loc>
-    <lastmod>2026-04-21</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>

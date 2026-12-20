@@ -1,0 +1,278 @@
+{
+  "model": "SmolLM2-135M-Instruct Q4_K_M",
+  "hash": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+  "node": "v26.13.0",
+  "runner": "node-llama-cpp 3.22.4",
+  "chip": "Apple M4 Pro",
+  "backend": "metal",
+  "gpuLayers": 31,
+  "settings": {
+    "contextSize": 1024,
+    "threads": 2
+  },
+  "decoding": {
+    "temperature": 0,
+    "seed": 42,
+    "maxTokens": 32
+  },
+  "systemPrompt": "Migrate the order client from v1 to v2. Choose the replacement string for the marked code only. Return the requested JSON patch.",
+  "tasks": [
+    {
+      "file": "adapter",
+      "prompt": "v2 sends a missing order as null. Replace X in if (order === null) return {status: X}. Preserve the v1 missing-order response status 404.",
+      "choices": [
+        "200",
+        "404",
+        "500"
+      ]
+    },
+    {
+      "file": "checkout",
+      "prompt": "v2 success payload is { totalCents: 1250, quantity: 3 }. Replace X in return order.X to return the total in cents.",
+      "choices": [
+        "quantity",
+        "totalCents",
+        "price"
+      ]
+    },
+    {
+      "file": "returns",
+      "prompt": "v2 success payload is { totalCents: 1250, quantity: 3 }. Replace X in return order.X to return the number of units.",
+      "choices": [
+        "quantity",
+        "totalCents",
+        "units"
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "strategy": "single",
+      "patches": [
+        "200",
+        "price",
+        "units"
+      ],
+      "checks": {
+        "missing": false,
+        "checkout-1250": false,
+        "returns-1250": false,
+        "checkout-0": false,
+        "returns-0": false,
+        "checkout-50": false,
+        "returns-50": false
+      },
+      "accepted": false,
+      "ms": 228
+    },
+    {
+      "strategy": "swarm",
+      "patches": [
+        "200",
+        "quantity",
+        "quantity"
+      ],
+      "checks": {
+        "missing": false,
+        "checkout-1250": false,
+        "returns-1250": true,
+        "checkout-0": false,
+        "returns-0": true,
+        "checkout-50": false,
+        "returns-50": true
+      },
+      "accepted": false,
+      "ms": 283
+    },
+    {
+      "strategy": "swarm",
+      "patches": [
+        "200",
+        "quantity",
+        "quantity"
+      ],
+      "checks": {
+        "missing": false,
+        "checkout-1250": false,
+        "returns-1250": true,
+        "checkout-0": false,
+        "returns-0": true,
+        "checkout-50": false,
+        "returns-50": true
+      },
+      "accepted": false,
+      "ms": 290
+    },
+    {
+      "strategy": "single",
+      "patches": [
+        "200",
+        "price",
+        "units"
+      ],
+      "checks": {
+        "missing": false,
+        "checkout-1250": false,
+        "returns-1250": false,
+        "checkout-0": false,
+        "returns-0": false,
+        "checkout-50": false,
+        "returns-50": false
+      },
+      "accepted": false,
+      "ms": 228
+    },
+    {
+      "strategy": "single",
+      "patches": [
+        "200",
+        "price",
+        "units"
+      ],
+      "checks": {
+        "missing": false,
+        "checkout-1250": false,
+        "returns-1250": false,
+        "checkout-0": false,
+        "returns-0": false,
+        "checkout-50": false,
+        "returns-50": false
+      },
+      "accepted": false,
+      "ms": 220
+    },
+    {
+      "strategy": "swarm",
+      "patches": [
+        "200",
+        "quantity",
+        "quantity"
+      ],
+      "checks": {
+        "missing": false,
+        "checkout-1250": false,
+        "returns-1250": true,
+        "checkout-0": false,
+        "returns-0": true,
+        "checkout-50": false,
+        "returns-50": true
+      },
+      "accepted": false,
+      "ms": 276
+    },
+    {
+      "strategy": "swarm",
+      "patches": [
+        "200",
+        "quantity",
+        "quantity"
+      ],
+      "checks": {
+        "missing": false,
+        "checkout-1250": false,
+        "returns-1250": true,
+        "checkout-0": false,
+        "returns-0": true,
+        "checkout-50": false,
+        "returns-50": true
+      },
+      "accepted": false,
+      "ms": 281
+    },
+    {
+      "strategy": "single",
+      "patches": [
+        "200",
+        "price",
+        "units"
+      ],
+      "checks": {
+        "missing": false,
+        "checkout-1250": false,
+        "returns-1250": false,
+        "checkout-0": false,
+        "returns-0": false,
+        "checkout-50": false,
+        "returns-50": false
+      },
+      "accepted": false,
+      "ms": 231
+    },
+    {
+      "strategy": "single",
+      "patches": [
+        "200",
+        "price",
+        "units"
+      ],
+      "checks": {
+        "missing": false,
+        "checkout-1250": false,
+        "returns-1250": false,
+        "checkout-0": false,
+        "returns-0": false,
+        "checkout-50": false,
+        "returns-50": false
+      },
+      "accepted": false,
+      "ms": 225
+    },
+    {
+      "strategy": "swarm",
+      "patches": [
+        "200",
+        "quantity",
+        "quantity"
+      ],
+      "checks": {
+        "missing": false,
+        "checkout-1250": false,
+        "returns-1250": true,
+        "checkout-0": false,
+        "returns-0": true,
+        "checkout-50": false,
+        "returns-50": true
+      },
+      "accepted": false,
+      "ms": 271
+    },
+    {
+      "strategy": "swarm",
+      "patches": [
+        "200",
+        "quantity",
+        "quantity"
+      ],
+      "checks": {
+        "missing": false,
+        "checkout-1250": false,
+        "returns-1250": true,
+        "checkout-0": false,
+        "returns-0": true,
+        "checkout-50": false,
+        "returns-50": true
+      },
+      "accepted": false,
+      "ms": 275
+    },
+    {
+      "strategy": "single",
+      "patches": [
+        "200",
+        "price",
+        "units"
+      ],
+      "checks": {
+        "missing": false,
+        "checkout-1250": false,
+        "returns-1250": false,
+        "checkout-0": false,
+        "returns-0": false,
+        "checkout-50": false,
+        "returns-50": false
+      },
+      "accepted": false,
+      "ms": 224
+    }
+  ]
+}

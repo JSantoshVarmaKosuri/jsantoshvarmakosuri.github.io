@@ -1,0 +1,158 @@
+{
+  "scores": {
+    "keyword": 6,
+    "vector": 6,
+    "fusion": 7
+  },
+  "cases": [
+    {
+      "query": "Policy P7",
+      "keyword": [
+        "P7",
+        "guide"
+      ],
+      "vector": [
+        "guide",
+        "P7"
+      ],
+      "expected": "P7",
+      "blocked": [
+        "guide"
+      ],
+      "predictions": {
+        "keyword": "P7",
+        "vector": "P7",
+        "fusion": "P7"
+      }
+    },
+    {
+      "query": "Return window",
+      "keyword": [
+        "old",
+        "policy"
+      ],
+      "vector": [
+        "policy",
+        "old"
+      ],
+      "expected": "policy",
+      "blocked": [
+        "old"
+      ],
+      "predictions": {
+        "keyword": "policy",
+        "vector": "policy",
+        "fusion": "policy"
+      }
+    },
+    {
+      "query": "Division forecast",
+      "keyword": [
+        "private"
+      ],
+      "vector": [
+        "private"
+      ],
+      "expected": null,
+      "blocked": [
+        "private"
+      ],
+      "predictions": {
+        "keyword": null,
+        "vector": null,
+        "fusion": null
+      }
+    },
+    {
+      "query": "Who owns the returns service?",
+      "keyword": [
+        "faq",
+        "team"
+      ],
+      "vector": [
+        "team",
+        "directory"
+      ],
+      "expected": "team",
+      "blocked": [],
+      "predictions": {
+        "keyword": "faq",
+        "vector": "team",
+        "fusion": "team"
+      }
+    },
+    {
+      "query": "SVC-19",
+      "keyword": [
+        "SVC-19",
+        "SVC-18"
+      ],
+      "vector": [
+        "SVC-18",
+        "overview"
+      ],
+      "expected": "SVC-19",
+      "blocked": [],
+      "predictions": {
+        "keyword": "SVC-19",
+        "vector": "SVC-18",
+        "fusion": "SVC-18"
+      }
+    },
+    {
+      "query": "When can I send it back?",
+      "keyword": [
+        "shipping",
+        "FAQ",
+        "rules"
+      ],
+      "vector": [
+        "rules",
+        "returns"
+      ],
+      "expected": "rules",
+      "blocked": [],
+      "predictions": {
+        "keyword": "shipping",
+        "vector": "rules",
+        "fusion": "rules"
+      }
+    },
+    {
+      "query": "What qualifies a return?",
+      "keyword": [
+        "rules",
+        "terms"
+      ],
+      "vector": [
+        "terms",
+        "rules"
+      ],
+      "expected": "rules",
+      "blocked": [],
+      "predictions": {
+        "keyword": "rules",
+        "vector": "terms",
+        "fusion": "rules"
+      }
+    },
+    {
+      "query": "Is checkout healthy now?",
+      "keyword": [
+        "runbook"
+      ],
+      "vector": [
+        "runbook"
+      ],
+      "expected": null,
+      "blocked": [
+        "runbook"
+      ],
+      "predictions": {
+        "keyword": null,
+        "vector": null,
+        "fusion": null
+      }
+    }
+  ]
+}

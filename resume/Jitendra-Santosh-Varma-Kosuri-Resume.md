@@ -23,7 +23,7 @@ Solution architect with **15+ years** in software engineering across **20+ enter
 - **Multi-agent modernization.** Designed a Kafka-based orchestration framework that maps code dependencies, assigns parallel migration tasks and combines agent-generated patches for engineering review.
 - **Enterprise search.** Built retrieval-augmented generation (RAG) pipelines with document ingestion, knowledge graphs and OpenSearch. Combined keyword and vector search to ground answers in enterprise documents.
 - **AI-assisted software development lifecycle (SDLC).** Designed a platform to refine requirements, detect duplicate work and carry acceptance criteria through issue creation, coding, testing, documentation and delivery.
-- **Enterprise product management.** Contributed to [AI Jeannie](https://marketplace.atlassian.com/apps/1232950/ai-jeannie?tab=overview) for Jira Cloud, which turns project definitions into epics, user stories, acceptance criteria and sequence diagrams.
+- **Product architecture.** Contributed to the architecture and Jira Cloud integration of [AI Jeannie](https://marketplace.atlassian.com/apps/1232950/ai-jeannie?tab=overview), helping teams turn briefs into epics, stories, acceptance criteria and sequence diagrams.
 
 ## Customer delivery and architecture leadership
 
@@ -41,8 +41,8 @@ Solution architect with **15+ years** in software engineering across **20+ enter
 
 **User Experience Engineering Associate Manager** | Hyderabad, India | Jul 2021 - Jul 2023
 
-- Led modernization of web applications and distributed services on AWS after Accenture acquired Imaginea Technologies.
-- Managed design reviews with product and delivery teams. Established shared components, REST API contracts and observability standards for cloud services.
+- Led AWS modernization of web applications and distributed services after Accenture acquired Imaginea Technologies.
+- Led product and delivery reviews that gave teams shared UI components, REST API contracts and observability standards for cloud services.
 
 ### Imaginea Technologies (Pramati Technologies)
 
